@@ -24,3 +24,19 @@ Este projeto foi concebido com o objetivo de aplicar conceitos e estudos relacio
 
 - **Azure.Storage.Blobs (12.17.0):** [![NuGet](https://img.shields.io/nuget/v/Azure.Storage.Blobs)](https://www.nuget.org/packages/Azure.Storage.Blobs)
   - Usado para armazenar imagens no Azure Storage.
+
+## Executando o projeto
+- Certifique-se de que você tenha o .NET 6 SDK instalado em sua máquina. Você pode verificar a versão do .NET usando o seguinte comando no terminal:
+  -   ```shell dotnet --version```
+- Clone o repositório do projeto para o seu ambiente local usando o Git:
+  -  ```git clone https://github.com/mathfrance/EntertenimentManagementAPI.git``` 
+- Configure a **ConectionString** no arquivo **appsettings.json**. Deve ser uma base SQL Server.
+- Abra um terminal na raiz do projeto e execute o seguinte comando para restaurar todos os pacotes necessários:
+  - ```dotnet retore```
+- Após a conclusão da restauração de pacotes, compile a aplicação com o seguinte comando:
+  - ```dotnet build```
+- Abra um terminal na pasta do projeto **EntertenimentManager.Infra** e execute o seguinte comando para criar o banco de dados e aplicar as migrações:
+  - ```dotnet ef database update -s ..\EntertenimentManager.API\```
+- Rode o comando abaixo na pasta do projeto **EntertenimentManager.API** para iniciar o projeto:
+  - ```dotnet run``` 
+
